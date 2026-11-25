@@ -1,0 +1,3 @@
+# The pinned newlib-nano object is committed; the object assembled from
+# libnano.S by build.sh is not.
+!nano.o

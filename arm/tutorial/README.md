@@ -16,6 +16,7 @@ To verify programs in x86, see `x86/tutorial`.
 8. `safety.ml`: Verify the safety property (constant-time and and memory-safe)
 9. `aes_encrypt.ml`: Verifying a simple AES encryption program.
 10. `aes_decrypt.ml`: Verifying a simple AES decryption program.
+11. `linked_list.ml`: Verifying a loop that walks a linked list in memory, using the list segments of `common/listseg.ml`.
 
 ### Relational reasoning
 
